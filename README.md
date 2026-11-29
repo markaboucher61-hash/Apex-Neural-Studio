@@ -16,6 +16,7 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 - Native x64 local GGUF inference.
 - Persistent local conversation memory.
+- Local-only companion personalisation: no online user account required. FREEdom ADV states that personalisation information and conversations are not transmitted to external services.
 - Multilingual interaction, subject to the selected model's capabilities.
 - A desktop companion designed around personalisation and local operation.
 - Independent development by FREEdom ADV.
