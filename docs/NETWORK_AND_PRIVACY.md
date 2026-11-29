@@ -22,4 +22,4 @@ The companion requests a name and date of birth to support personalisation and a
 
 ## Customer support
 
-Customers can contact FREEdom ADV through PayPal messaging where available for suggestions, upgrades and bug reports. This communication is separate from Apex Neural Studio and does not grant the publisher access to local companion data. PayPal communications are subject to PayPal's own terms and privacy practices. Do not include private conversation history or sensitive personal information in support messages.
+Demo users can contact FREEdom ADV through [GitHub Issues](https://github.com/markaboucher61-hash/Apex-Neural-Studio/issues). PayPal messaging, where available, is reserved for paid customers seeking support, upgrades or submitting suggestions and bug reports. GitHub Issues are public; never post private companion data there. This communication is separate from Apex Neural Studio and does not grant the publisher access to local companion data. PayPal communications are subject to PayPal's own terms and privacy practices. Do not include private conversation history or sensitive personal information in support messages.
