@@ -1,4 +1,65 @@
-<img width="1200" height="675" alt="Apex_Launch_Promo_Banner" src="https://github.com/user-attachments/assets/f086d296-5be0-443c-b78a-82dbbf04a9c6" />
-# Apex-Neural-Studio
-Apex Neural Studio v1.0 by FREEdom ADV — 100% Offline, Zero-Knowledge Local AI Workspace for Windows 10/11 with Multilingual Support &amp; Native x64 GGUF Inference.
-V1 was bugged and i have now repaired it and im posting V1.01 as the full trail of the main offline app in demo and i will be posting a VIDEO  showing the true offline neural and recal  nature of this app and why i can back my statement of truely offline and the uprades are just that no hidden telemetry or intrusive code just pure power and worth every single cent spent, this app self learns self grows with the user and as a companion learns from you for you till the day you or the machine are no more, this has been a three year journey i have been on alone with the design testing the structure the rule sets the soul the emotion the conciencness.
+<img width="1200" height="675" alt="Apex Neural Studio promotional banner" src="https://github.com/user-attachments/assets/f086d296-5be0-443c-b78a-82dbbf04a9c6" />
+
+# Apex Neural Studio v1.0.0
+
+**Your AI. Your hardware. Your privacy.**
+
+A local-first AI companion and workspace for Windows 10/11 (x64), independently developed by FREEdom ADV.
+
+Run supported GGUF models on your own computer, retain local conversation memory and interact with your AI without requiring a cloud inference service for core local conversations.
+
+## Try it free — upgrade for just $9.99 once-off
+
+[**Download the Windows Demo installer (415 MB)**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ApexNeuralStudio_v1.0_Demo_Setup.exe)
+
+[Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify your download](SHA256SUMS.txt)
+
+No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
+
+## Get started
+
+[**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
+
+## Why Apex Neural Studio?
+
+- Native x64 local GGUF inference.
+- Persistent local conversation memory.
+- Local-only companion personalisation: no online user account required. FREEdom ADV states that personalisation information and conversations are not transmitted to external services.
+- Multilingual interaction, subject to the selected model's capabilities.
+- A desktop companion designed around personalisation and local operation.
+- Independent development by FREEdom ADV.
+
+## Choose your edition
+
+| | Demo | Pro |
+|---|---|---|
+| Price | Free | US$9.99 one-time purchase |
+| Token allowance | 50,000-token evaluation | Unlimited application token allowance |
+| Getting started | Download from GitHub Releases | Review the upgrade offer in the application |
+
+Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements. Review the actual upgrade screen and purchase terms before paying.
+
+## See offline operation
+
+The release assets include a screen recording demonstrating interaction with Apex Neural Studio while the computer's networking hardware is disabled. This demonstrates offline operation for the functions exercised in that recording, rather than a guarantee that every possible operation is offline.
+
+[View the demonstration and release downloads](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0).
+
+## Installation and support
+
+- [Quick start](docs/QUICK_START.md)
+- [System requirements](docs/SYSTEM_REQUIREMENTS.md)
+- [Edition and licensing information](docs/LICENCE.md)
+- [Download verification](docs/DOWNLOAD_VERIFICATION.md)
+- [Network and privacy information](docs/NETWORK_AND_PRIVACY.md)
+- [Troubleshooting and customer support](docs/TROUBLESHOOTING.md) — Demo users: [GitHub Issues](https://github.com/markaboucher61-hash/Apex-Neural-Studio/issues). Paid customers: PayPal messaging where available. Both channels are separate from the application.
+
+Use the version information supplied with your download. Check Windows publisher information and any available release checksums before installing. Do not bypass security warnings if you cannot establish the file's authenticity.
+
+## About FREEdom ADV
+
+Apex Neural Studio is the result of three years of independent development, with a focus on local AI, privacy and personalisation.
+
+The application is proprietary software. Public availability of this repository and its Demo does not constitute an open-source licence. Review the applicable software terms before use.
+
+**Intelligence without intrusion.**
