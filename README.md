@@ -25,10 +25,10 @@ Run supported GGUF models on your own computer, retain local conversation memory
 | | Demo | Pro |
 |---|---|---|
 | Price | Free | US$9.99 one-time purchase |
-| Evaluation | 50,000-token evaluation | Paid upgrade |
+| Token allowance | 50,000-token evaluation | Unlimited application token allowance |
 | Getting started | Download from GitHub Releases | Review the upgrade offer in the application |
 
-Review the actual upgrade screen for the included Pro features and purchase terms before paying.
+Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements. Review the actual upgrade screen and purchase terms before paying.
 
 ## See offline operation
 
