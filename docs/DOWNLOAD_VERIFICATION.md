@@ -9,4 +9,4 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\ApexNeuralStudio_v1.0_Demo_Setup.
 Get-AuthenticodeSignature -LiteralPath '.\ApexNeuralStudio_v1.0_Demo_Setup.exe' | Format-List Status, StatusMessage, SignerCertificate
 ```
 
-Compare the hash with an independently published publisher checksum when available. Computing a hash alone does not establish authenticity. Signing status and reference checksums have not yet been verified for this documentation. Do not bypass security warnings if authenticity cannot be established.
+Compare the hash with the GitHub release asset digest listed in [SHA256SUMS.txt](../SHA256SUMS.txt). These digests were retrieved from GitHub release metadata, not independently recomputed from downloaded binaries. Computing a hash alone does not establish publisher authenticity. Windows signing status has not yet been verified. Do not bypass security warnings if authenticity cannot be established.
