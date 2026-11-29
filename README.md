@@ -1,6 +1,6 @@
 <img width="1200" height="675" alt="Apex Neural Studio promotional banner" src="https://github.com/user-attachments/assets/f086d296-5be0-443c-b78a-82dbbf04a9c6" />
 
-# Apex Neural Studio
+# Apex Neural Studio v1.0.0
 
 **Your AI. Your hardware. Your privacy.**
 
@@ -10,7 +10,7 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 ## Get started
 
-[**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
+[**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
 
 ## Why Apex Neural Studio?
 
@@ -34,11 +34,14 @@ Review the actual upgrade screen for the included Pro features and purchase term
 
 The release assets include a screen recording demonstrating interaction with Apex Neural Studio while the computer's networking hardware is disabled. This demonstrates offline operation for the functions exercised in that recording, rather than a guarantee that every possible operation is offline.
 
-[View the demonstration and release downloads](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
+[View the demonstration and release downloads](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0).
 
 ## Installation and support
 
-- [Quick start and requirements](docs/QUICK_START.md)
+- [Quick start](docs/QUICK_START.md)
+- [System requirements](docs/SYSTEM_REQUIREMENTS.md)
+- [Edition and licensing information](docs/LICENCE.md)
+- [Download verification](docs/DOWNLOAD_VERIFICATION.md)
 - [Network and privacy information](docs/NETWORK_AND_PRIVACY.md)
 - [Troubleshooting and feedback](docs/TROUBLESHOOTING.md)
 
