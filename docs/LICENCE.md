@@ -11,7 +11,7 @@ Review the actual upgrade offer for included features and the applicable softwar
 
 ## Startup declaration and personalisation
 
-At application startup, users must acknowledge the EULA, age restrictions and applicable usage rules presented by the application. The name and date of birth requested by the companion are for user personalisation and age awareness, not account registration. Language selection establishes the user's preferred interaction language. Consult the actual on-screen declaration for the binding terms and eligibility requirements.
+At application startup, users must acknowledge the EULA, age restrictions and applicable usage rules presented by the application. The name and date of birth requested by the companion are for user personalisation and age awareness, not account registration. According to FREEdom ADV, this personalisation information remains exclusively on the user's own computer. Language selection establishes the user's preferred interaction language. Consult the actual on-screen declaration for the binding terms and eligibility requirements.
 
 ## Full Pro Studio features
 
