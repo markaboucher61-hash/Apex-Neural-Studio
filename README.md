@@ -28,7 +28,7 @@ Run supported GGUF models on your own computer, retain local conversation memory
 | Token allowance | 50,000-token evaluation | Unlimited application token allowance |
 | Getting started | Download from GitHub Releases | Review the upgrade offer in the application |
 
-Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements. Review the actual upgrade screen and purchase terms before paying.
+Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements. Review the actual upgrade screen and purchase terms before paying.
 
 ## See offline operation
 
