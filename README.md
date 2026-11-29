@@ -8,6 +8,14 @@ A local-first AI companion and workspace for Windows 10/11 (x64), independently 
 
 Run supported GGUF models on your own computer, retain local conversation memory and interact with your AI without requiring a cloud inference service for core local conversations.
 
+## Try it free — upgrade for just $9.99 once-off
+
+[**Download the Windows Demo installer (415 MB)**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ApexNeuralStudio_v1.0_Demo_Setup.exe)
+
+[Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify your download](SHA256SUMS.txt)
+
+No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
+
 ## Get started
 
 [**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
