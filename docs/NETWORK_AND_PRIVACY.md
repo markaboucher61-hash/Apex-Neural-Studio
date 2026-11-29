@@ -15,3 +15,7 @@ The release includes a recording of the application operating with networking ha
 Local processing does not automatically mean that local files are encrypted or inaccessible to other software on the computer. Protect your Windows account and backups accordingly.
 
 Exact storage paths, retention controls, encryption status, network endpoints and activation behaviour have not yet been documented here. This page is a technical overview, not a comprehensive privacy policy.
+
+## User personalisation
+
+The companion requests a name and date of birth to support personalisation and age awareness, rather than to register an online account. The startup declaration presents the EULA, age restrictions and usage rules for acknowledgement. Exact storage, retention and deletion behaviour for these fields remains to be documented.
