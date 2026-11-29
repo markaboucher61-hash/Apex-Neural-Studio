@@ -44,7 +44,7 @@ The release assets include a screen recording demonstrating interaction with Ape
 - [Edition and licensing information](docs/LICENCE.md)
 - [Download verification](docs/DOWNLOAD_VERIFICATION.md)
 - [Network and privacy information](docs/NETWORK_AND_PRIVACY.md)
-- [Troubleshooting and customer support](docs/TROUBLESHOOTING.md) — contact FREEdom ADV through PayPal messaging where available, separately from the application.
+- [Troubleshooting and customer support](docs/TROUBLESHOOTING.md) — Demo users: [GitHub Issues](https://github.com/markaboucher61-hash/Apex-Neural-Studio/issues). Paid customers: PayPal messaging where available. Both channels are separate from the application.
 
 Use the version information supplied with your download. Check Windows publisher information and any available release checksums before installing. Do not bypass security warnings if you cannot establish the file's authenticity.
 
