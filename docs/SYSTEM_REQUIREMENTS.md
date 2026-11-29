@@ -1,10 +1,14 @@
 # System requirements
 
-## Apex Neural Studio v1.0.0
+## Apex Neural Studio v1.0.0 Pro
 
-- Operating system: Windows 10 or Windows 11, x64.
-- Local inference: compatible GGUF model.
-- Storage: sufficient free space for the application, selected model and local data.
-- Memory and processing: requirements vary with model size, quantisation, context length and inference configuration.
+| Component | Developer-specified requirement |
+|---|---|
+| OS | Windows 10/11 x64 |
+| CPU | Intel Core i3, 10th generation or newer |
+| System RAM | 4 GB minimum; 8 GB recommended |
+| Graphics | Standard graphics for core operation; dedicated GPU not required for standard operation |
+| Voice inference | GPU with 2–4 GB VRAM |
+| Storage | Sufficient space for application, models and local data; exact Pro free-space requirement not yet specified |
 
-Exact minimum RAM, CPU instruction requirements, GPU compatibility and recommended configurations have not been benchmarked for this documentation. A dedicated GPU is not asserted to be mandatory or optional until the shipping build is verified. Evaluate compatibility with the free Demo before purchasing Pro.
+These are developer-specified requirements, not independently benchmarked configurations. Actual performance depends on the selected GGUF model, context length and inference settings. Evaluate compatibility using the free Demo before purchase.
