@@ -11,8 +11,12 @@ Apex Neural Studio targets Windows 10/11 x64. Local model performance depends on
 5. Launch Apex Neural Studio. Read and acknowledge the startup EULA, age restrictions and usage rules. Provide the name and date of birth requested for companion personalisation and select your preferred language. This is not account registration. Follow any model configuration prompts and use a compatible GGUF model.
 6. Try a short conversation and check that the application responds.
 
-The Demo is advertised as a 50,000-token evaluation. Consult the application for remaining usage and upgrade details. Exact token accounting is not documented here yet.
+The Demo is advertised as a 50,000-token evaluation. Consult the application for remaining usage and upgrade details. The supplied user guide states that up to 12 post-quota restarts remain before Demo mode locks. Pro removes the Demo output-token cap.
 
 Pro is advertised at US$9.99 as a one-time purchase. Review the actual checkout terms and included features before purchase.
 
 See [troubleshooting](TROUBLESHOOTING.md) for help.
+
+## Upgrading to Pro
+
+Choose Pro in the in-app Pay Now screen. Follow the PayPal instructions, including the hardware device ID, then enter the transaction ID and select Verify & Install Pro. Payment verification and package retrieval require internet connectivity. The Pro download is approximately 2 GB and occupies approximately 3 GB after installation. The application returns to offline operation after installation.
