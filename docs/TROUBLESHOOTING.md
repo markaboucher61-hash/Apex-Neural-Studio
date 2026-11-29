@@ -10,7 +10,7 @@ Check that the selected model is a supported GGUF file, that it is accessible an
 
 ## Reporting a problem
 
-When contacting FREEdom ADV through an official repository contact or feedback channel, include the application version, Windows version, CPU/GPU, RAM, model name, steps to reproduce and the exact error message.
+For suggestions, upgrade enquiries and bug reports, FREEdom ADV directs customers to PayPal messaging where available. This is separate from the application. When voluntarily contacting support, include the application version, Windows version, CPU/GPU, RAM, model name, steps to reproduce and the exact error message.
 
 Remove personal conversation content, licence keys, payment information and sensitive file paths from diagnostic material before sharing it publicly.
 
