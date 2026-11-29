@@ -19,3 +19,7 @@ Exact storage paths, retention controls, encryption status, network endpoints an
 ## User personalisation
 
 The companion requests a name and date of birth to support personalisation and age awareness, rather than to register an online account. The startup declaration presents the EULA, age restrictions and usage rules for acknowledgement. According to FREEdom ADV, the user's name, date of birth, personalisation information and conversation data remain on the user's own computer and are never transmitted to a website or external service by the application. No online user account is required. Online Pro purchase verification and package retrieval are separate operations; the purchase process uses a hardware device ID and PayPal transaction ID. Local retention and deletion controls have not been independently inspected.
+
+## Customer support
+
+Customers can contact FREEdom ADV through PayPal messaging where available for suggestions, upgrades and bug reports. This communication is separate from Apex Neural Studio and does not grant the publisher access to local companion data. PayPal communications are subject to PayPal's own terms and privacy practices. Do not include private conversation history or sensitive personal information in support messages.
