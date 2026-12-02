@@ -62,7 +62,9 @@ Use the version information supplied with your download. Check Windows publisher
 
 ## About FREEdom ADV
 
-Apex Neural Studio is the result of three years of independent development, with a focus on local AI, privacy and personalisation.
+I’m Mark Anthony Boucher, founder and solo developer of FREEdom ADV. I’m a multidisciplinary technology specialist with a Diploma in Electronic Engineering, an ECDL earned in 2007 through a university in England, long-term Microsoft and Windows experience, Google Product Specialist experience, and specialist MIT distance-learning training in Cross-Platform Mobile Application Development. That MIT programme was discontinued because of a lack of student interest before the professional diploma could be completed.
+
+I have developed Apex Neural Studio independently over three years, combining software engineering, local intelligence systems, desktop automation, multimodal interfaces, generative technology, testing, documentation, and product design. FREEdom ADV is self-funded and independent. Product capabilities, privacy behavior, hardware requirements, and availability should be evaluated from the published documentation and release materials.
 
 The application is proprietary software. Public availability of this repository and its Demo does not constitute an open-source licence. Review the applicable software terms before use.
 
