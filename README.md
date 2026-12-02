@@ -14,7 +14,7 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 [Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify your download](SHA256SUMS.txt)
 
-No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
+No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.\n\n[**Purchase Pro activation — US$9.99 once-off via PayPal**](https://paypal.me/MarkieB8403)\n\nThis PayPal.Me link is strictly for Apex Neural Studio Pro activation. It does not purchase the free Demo or Tier 3.
 
 ## Get started
 
