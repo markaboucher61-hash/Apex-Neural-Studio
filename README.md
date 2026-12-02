@@ -16,7 +16,7 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.\n\n[**Purchase Pro activation — US$9.99 once-off via PayPal**](https://paypal.me/MarkieB8403)\n\nThis PayPal.Me link is strictly for Apex Neural Studio Pro activation. It does not purchase the free Demo or Tier 3.
 
-## Get started
+## Local and remote setup support\n\nJohannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.\n\n## Get started
 
 [**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
 
