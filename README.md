@@ -1,6 +1,6 @@
 <img width="1200" height="675" alt="Apex Neural Studio promotional banner" src="https://github.com/user-attachments/assets/f086d296-5be0-443c-b78a-82dbbf04a9c6" />
 
-# Apex Neural Studio v1.0.0
+# Apex Neural Studio v1.0.1
 
 **Your AI. Your hardware. Your privacy.**
 
@@ -10,19 +10,19 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 ## Try the free Demo
 
-[**Download the Windows Demo installer (415 MB)**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ApexNeuralStudio_v1.0_Demo_Setup.exe)
+[**Download the Windows Demo installer (415 MB)**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.1/ApexNeuralStudio_v1.0.1_Demo_Setup.exe)
 
-[Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify your download](SHA256SUMS.txt)
+[Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify the v1.0.1 installer](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
 No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
 
-**Pro checkout is temporarily on hold.** The free Demo is still available.
+**Pro checkout is available in Demo v1.0.1.** Install the updated Demo, then open **PayPal Checkout & Auto-Installer** from the upgrade screen. After approving in PayPal, return to the same device and select **Verify & Install Pro**.
 
-Please do not pay through an older PayPal link or Demo button while we verify Pro delivery. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly. See the [upgrade status](docs/QUICK_START.md#upgrading-to-pro).
+Do not use older payment links or Demo checkout buttons. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly. See the [upgrade status](docs/QUICK_START.md#upgrading-to-pro).
 
 ## Local and remote setup support\n\nJohannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.\n\n## Get started
 
-[**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
+[**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
 
 ## Why Apex Neural Studio?
 
