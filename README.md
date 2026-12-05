@@ -1,6 +1,6 @@
 # Apex Neural Studio v1.0.1
 
-<img src="site/assets/freedom-adv-apex-logo.png" width="200" height="200" alt="FREEdom ADV logo featuring the Apex neural mark" />
+[![Apex Neural Studio v1.0.1 by FREEdom ADV. Free 50,000-token Demo for Windows 10/11.](site/assets/apex-neural-studio-v1.0.1-banner.jpg)](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
 **Your AI. Your hardware. Your privacy.**
 
