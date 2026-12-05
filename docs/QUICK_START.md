@@ -13,10 +13,16 @@ Apex Neural Studio targets Windows 10/11 x64. Local model performance depends on
 
 The Demo is advertised as a 50,000-token evaluation. Consult the application for remaining usage and upgrade details. The supplied user guide states that up to 12 post-quota restarts remain before Demo mode locks. Pro removes the Demo output-token cap.
 
-Pro is a US$9.99 one-time upgrade. New online purchases are temporarily on hold while we verify delivery.
+Pro is a US$9.99 one-time upgrade. New purchases require Demo v1.0.1 or later.
 
 See [troubleshooting](TROUBLESHOOTING.md) for help.
 
 ## Upgrading to Pro
 
-**Pro checkout is temporarily on hold.** Please do not pay through an older PayPal link or Demo button. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post receipts or device IDs on GitHub. The free Demo is still available.
+1. Install [Demo v1.0.1](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1) on the Windows PC you want to upgrade.
+2. In the upgrade screen, select **Open PayPal Checkout & Auto-Installer** and open PayPal checkout from there.
+3. Approve the one-time US$9.99 purchase in PayPal. Return to Apex on the same device and select **Verify & Install Pro**. Keep the APX reference privately for support.
+
+Checkout and installation require internet access. The core Demo still runs offline.
+
+**Already paid through an older link?** Don’t pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post receipts or device IDs on GitHub.
