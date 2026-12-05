@@ -18,6 +18,8 @@ No subscription is required for Pro. Try the free evaluation on your own hardwar
 
 **Pro checkout is available in Demo v1.0.1.** Install the updated Demo, then open **PayPal Checkout & Auto-Installer** from the upgrade screen. After approving in PayPal, return to the same device and select **Verify & Install Pro**.
 
+**Internet access is only required during the Pro upgrade: checkout, verification, and download and installation. Once Pro is installed, Apex runs offline again. No ongoing internet connection is required.**
+
 Do not use older payment links or Demo checkout buttons. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly. See the [upgrade status](docs/QUICK_START.md#upgrading-to-pro).
 
 ## Local and remote setup support\n\nJohannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.\n\n## Get started
