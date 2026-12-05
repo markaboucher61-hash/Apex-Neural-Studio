@@ -23,6 +23,6 @@ See [troubleshooting](TROUBLESHOOTING.md) for help.
 2. In the upgrade screen, select **Open PayPal Checkout & Auto-Installer** and open PayPal checkout from there.
 3. Approve the one-time US$9.99 purchase in PayPal. Return to Apex on the same device and select **Verify & Install Pro**. Keep the APX reference privately for support.
 
-Checkout and installation require internet access. The core Demo still runs offline.
+Internet access is only required during the Pro upgrade: checkout, verification, and download and installation. Once Pro is installed, Apex runs offline again. No ongoing internet connection is required.
 
 **Already paid through an older link?** Don’t pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post receipts or device IDs on GitHub.
