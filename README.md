@@ -8,7 +8,7 @@ A local-first AI companion and workspace for Windows 10/11 (x64), independently 
 
 Run supported GGUF models on your own computer, retain local conversation memory and interact with your AI without requiring a cloud inference service for core local conversations.
 
-## Try it free — upgrade for just $9.99 once-off
+## Try the free Demo
 
 [**Download the Windows Demo installer (415 MB)**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ApexNeuralStudio_v1.0_Demo_Setup.exe)
 
@@ -16,9 +16,9 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
 
-[**Buy Apex Neural Studio Pro activation for US$9.99 via PayPal**](https://www.paypal.com/ncp/payment/6F5RUH8J6GKHG)
+**Pro checkout is temporarily on hold.** The free Demo is still available.
 
-Before paying, open **Pay Now → Pro** in the Demo and check the device-ID instructions. After payment, keep your PayPal transaction ID and enter it in **Verify & Install Pro**. See the [upgrade guide](docs/QUICK_START.md#upgrading-to-pro). This one-time payment is for Pro only; it does not purchase the free Demo or Tier 3.
+Please do not pay through an older PayPal link or Demo button while we verify Pro delivery. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly. See the [upgrade status](docs/QUICK_START.md#upgrading-to-pro).
 
 ## Local and remote setup support\n\nJohannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.\n\n## Get started
 
