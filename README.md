@@ -16,7 +16,7 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
 
-**Pro checkout is available in Demo v1.0.1.** Install the updated Demo, then open **PayPal Checkout & Auto-Installer** from the upgrade screen. After approving in PayPal, return to the same device and select **Verify & Install Pro**.
+**Pro checkout is back in Demo v1.0.1.** Sorry about the hiccup with Pro delivery, and thanks for your patience. Install the updated Demo, then open **PayPal Checkout & Auto-Installer** from the upgrade screen. After approving in PayPal, return to the same device and select **Verify & Install Pro**.
 
 **Internet access is only required during the Pro upgrade: checkout, verification, and download and installation. Once Pro is installed, Apex runs offline again. No ongoing internet connection is required.**
 
