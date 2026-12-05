@@ -1,6 +1,6 @@
-<img width="1200" height="675" alt="Apex Neural Studio promotional banner" src="https://github.com/user-attachments/assets/f086d296-5be0-443c-b78a-82dbbf04a9c6" />
-
 # Apex Neural Studio v1.0.1
+
+<img src="site/assets/freedom-adv-apex-logo.png" width="200" height="200" alt="FREEdom ADV logo featuring the Apex neural mark" />
 
 **Your AI. Your hardware. Your privacy.**
 
