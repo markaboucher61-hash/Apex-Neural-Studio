@@ -45,6 +45,10 @@ Do not use older payment links or Demo checkout buttons. If you already paid, do
 
 Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements. Review the actual upgrade screen and purchase terms before paying.
 
+## In development: Apex Mobile
+
+FREEdom ADV is prototyping a separate Android app for on-device scam checks and private file sharing. The first prototype uses a simulated traffic-fine message and synthetic documents to test the flow. Apex Mobile is not publicly available yet; the next milestone is Android device testing.
+
 ## Tier 3 future announcement
 
 A separate Tier 3 release is prepared for a future announcement once 15,000 Pro licenses have been achieved. It is separate from the current Demo and US$9.99 Pro release. Availability, terms and eligibility will be announced separately.
