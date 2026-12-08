@@ -16,7 +16,7 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
 
-**Pro checkout is back in Demo v1.0.1.** Sorry about the hiccup with Pro delivery, and thanks for your patience. Install the updated Demo, then open **PayPal Checkout & Auto-Installer** from the upgrade screen. After approving in PayPal, return to the same device and select **Verify & Install Pro**.
+**Apex Pro is available for US$9.99 as a one-time purchase.** From the upgrade screen in the existing Windows Demo, open **PayPal Checkout & Auto-Installer**. After approving in PayPal, use the **Cloudflare return page** to verify payment and download **Get Apex Pro Setup**. Run it on the same Windows PC and enter the private checkout code shown on that page. [Read the upgrade steps](docs/QUICK_START.md#upgrading-to-pro).
 
 **Internet access is only required during the Pro upgrade: checkout, verification, and download and installation. Once Pro is installed, Apex runs offline again. No ongoing internet connection is required.**
 
