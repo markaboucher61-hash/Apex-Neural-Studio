@@ -6,6 +6,8 @@
 
 A local-first AI companion and workspace for Windows 10/11 (x64), independently developed by FREEdom ADV.
 
+[Official FREEdom ADV | Apex Neural Studio landing page](https://sites.google.com/view/freedom-adv-apex-neural-studio/home)
+
 Run supported GGUF models on your own computer, retain local conversation memory and interact with your AI without requiring a cloud inference service for core local conversations.
 
 ## Try the free Demo
