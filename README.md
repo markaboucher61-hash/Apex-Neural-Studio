@@ -16,11 +16,11 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
 
-**Apex Pro is available for US$9.99 as a one-time purchase.** From the upgrade screen in the existing Windows Demo, open **PayPal Checkout & Auto-Installer**. After approving in PayPal, use the **Cloudflare return page** to verify payment and download **Get Apex Pro Setup**. Run it on the same Windows PC and enter the private checkout code shown on that page. [Read the upgrade steps](docs/QUICK_START.md#upgrading-to-pro).
+**Apex Pro is available for US$9.99 as a one-time purchase.** In the current Windows Demo, open **Pay Pro**, then select **Open PayPal Checkout & Auto-Installer**. After approving in PayPal, use the **Cloudflare return page** to verify payment and download **Get Apex Pro Setup**. Run it on the same Windows PC and enter the private checkout code shown on that page. [Read the upgrade steps](docs/QUICK_START.md#upgrading-to-pro).
 
 **Internet access is only required during the Pro upgrade: checkout, verification, and download and installation. Once Pro is installed, Apex runs offline again. No ongoing internet connection is required.**
 
-Do not use older payment links or Demo checkout buttons. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly. See the [upgrade status](docs/QUICK_START.md#upgrading-to-pro).
+Use the current Demo (v1.0.1), not older payment links. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly. See the [upgrade status](docs/QUICK_START.md#upgrading-to-pro).
 
 ## Local and remote setup support\n\nJohannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.\n\n## Get started
 
