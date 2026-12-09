@@ -57,7 +57,7 @@ A separate Tier 3 release is prepared for a future announcement once 15,000 Pro 
 
 The release assets include a screen recording demonstrating interaction with Apex Neural Studio while the computer's networking hardware is disabled. This demonstrates offline operation for the functions exercised in that recording, rather than a guarantee that every possible operation is offline.
 
-[View the demonstration and release downloads](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0).
+[Watch the original offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0) or [download the current Windows Demo](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
 
 ## Installation and support
 
