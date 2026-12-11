@@ -8,7 +8,7 @@ Apex Neural Studio targets Windows 10/11 x64. Local model performance depends on
 2. Review its version, notes and available downloads. Choose the current v1.0.1 Demo setup executable, not an original v1.0.0 archive.
 3. Verify the download against any publisher-provided checksum and inspect Windows publisher information. If authenticity cannot be established, stop and seek clarification.
 4. Follow the installer prompts. Review the displayed software terms.
-5. Launch Apex Neural Studio. Read and acknowledge the startup EULA, age restrictions and usage rules. Provide the name and date of birth requested for companion personalisation and select your preferred language. This is not account registration. Follow any model configuration prompts and use a compatible GGUF model.
+5. Launch Apex Neural Studio. Read and acknowledge the startup EULA, age restrictions and usage rules. Provide the name and date of birth requested for companion personalisation and select your preferred language. This is not account registration. The Windows Demo includes its local model; no separate model download is needed to start.
 6. Try a short conversation and check that the application responds.
 
 The Demo is advertised as a 50,000-token evaluation. Consult the application for remaining usage and upgrade details. The supplied user guide states that up to 12 post-quota restarts remain before Demo mode locks. Pro removes the Demo output-token cap.
