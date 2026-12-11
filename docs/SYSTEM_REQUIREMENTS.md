@@ -1,6 +1,6 @@
 # System requirements
 
-## Apex Neural Studio v1.0.0 Pro
+## Apex Neural Studio Pro
 
 | Component | Developer-specified requirement |
 |---|---|
@@ -10,5 +10,7 @@
 | Graphics | Standard graphics for core operation; dedicated GPU not required for standard operation |
 | Voice inference | GPU with 2–4 GB VRAM |
 | Storage | Approximately 2 GB download and 3 GB installed Pro package; allow additional space for models, local data and temporary installation files |
+
+The current public Demo is v1.0.1. The table describes Pro requirements, not a Pro build number.
 
 These are developer-specified requirements, not independently benchmarked configurations. Actual performance depends on the selected GGUF model, context length and inference settings. Evaluate compatibility using the free Demo before purchase.

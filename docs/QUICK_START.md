@@ -5,7 +5,7 @@
 Apex Neural Studio targets Windows 10/11 x64. Local model performance depends on CPU, GPU, available RAM and model size. Exact minimum and recommended hardware specifications have not yet been published here.
 
 1. Open the [latest release](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
-2. Review its version, notes and available downloads. Choose the Demo setup executable if you want the installer. Consult the release notes before choosing the ZIP alternative.
+2. Review its version, notes and available downloads. Choose the current v1.0.1 Demo setup executable, not an original v1.0.0 archive.
 3. Verify the download against any publisher-provided checksum and inspect Windows publisher information. If authenticity cannot be established, stop and seek clarification.
 4. Follow the installer prompts. Review the displayed software terms.
 5. Launch Apex Neural Studio. Read and acknowledge the startup EULA, age restrictions and usage rules. Provide the name and date of birth requested for companion personalisation and select your preferred language. This is not account registration. Follow any model configuration prompts and use a compatible GGUF model.
@@ -13,11 +13,13 @@ Apex Neural Studio targets Windows 10/11 x64. Local model performance depends on
 
 The Demo is advertised as a 50,000-token evaluation. Consult the application for remaining usage and upgrade details. The supplied user guide states that up to 12 post-quota restarts remain before Demo mode locks. Pro removes the Demo output-token cap.
 
-Pro is a US$9.99 one-time upgrade. New purchases require Demo v1.0.1 or later.
+Pro is a US$9.99 one-time upgrade. The current public Demo is v1.0.1. Check the upgrade status below before attempting a purchase.
 
 See [troubleshooting](TROUBLESHOOTING.md) for help.
 
 ## Upgrading to Pro
+
+**Checkout status:** The public Demo v1.0.1 did not open PayPal in our latest Windows test. The free Demo remains available. Do not try older payment links or pay a second time. The steps below describe the intended flow, not a verified working purchase today.
 
 1. Install [Demo v1.0.1](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1) on the Windows PC you want to upgrade.
 2. Open **Pay Pro** in the current Demo, select **Open PayPal Checkout & Auto-Installer** and open PayPal checkout from there.

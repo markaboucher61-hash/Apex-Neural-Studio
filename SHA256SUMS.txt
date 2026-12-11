@@ -1,3 +1,7 @@
+# Current Demo v1.0.1
+0946fecee2130140d4f4f48534365a42a0d49ca5c1976e200e83df6f90d06783  ApexNeuralStudio_v1.0.1_Demo_Setup.exe
+
+# v1.0.0 release archive (historical; not the current installer)
 e42f7c76887b4170400b40533f281c9baba4e8c4a3df24a9659793938e8d9b37  ApexNeuralStudio_v1.0_Demo_Setup.exe
 c1b6369ddef5d531fe4bccec950ad00851c8326847f263598b3088cfe6ac07e2  ApexNeuralStudio_v1.0_WhitePaper.pdf
 9994df0a5607da607207ce83d1c393593f9c92262cb05de1cc97c3394095648d  FREEdomADV_ApexNeuralStudio_v1.0_Demo_ReleasePack.zip
