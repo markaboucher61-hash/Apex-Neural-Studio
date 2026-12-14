@@ -4,7 +4,7 @@
 
 **Losing your internet connection shouldn’t mean losing access to useful help.**
 
-An offline companion and workspace for Windows 10/11 (x64), independently developed by FREEdom ADV.
+I built Apex Neural Studio for everyday use. It’s an offline assistant for Windows 10/11 (x64) that works without internet. You don’t need an account, and there’s no complicated setup.
 
 [FREEdom ADV company website](https://sites.google.com/view/freedom-adv-apex-neural-studio/)
 
