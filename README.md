@@ -18,11 +18,11 @@ Run supported GGUF models on your own computer, retain local conversation memory
 
 No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
 
-**Apex Pro is a US$9.99 one-time upgrade. Checkout status: under verification.** The current public Demo v1.0.1 did not open PayPal in the latest Windows test. The free Demo remains available. The intended upgrade flow is below. In the current Windows Demo, open **Pay Pro**, then select **Open PayPal Checkout & Auto-Installer**. After approving in PayPal, use the **Cloudflare return page** to verify payment and download **Get Apex Pro Setup**. Run it on the same Windows PC and enter the private checkout code shown on that page. [Read the upgrade steps](docs/QUICK_START.md#upgrading-to-pro).
+**Apex Pro is a US$9.99 one-time upgrade.** Install the current Windows Demo (v1.0.1) on the PC you want to upgrade. In the Demo, open **Pay Pro** and select **Open PayPal Checkout & Auto-Installer**. After approving payment in PayPal, verify the payment on the return page and download **Apex Pro Setup**. Run setup on the same Windows PC and enter the private checkout code shown on the return page. [See the current release and upgrade instructions](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
 
-**Internet access is only required during the Pro upgrade: checkout, verification, and download and installation. Once Pro is installed, Apex runs offline again. No ongoing internet connection is required.**
+**Apex does not require you to create an account or sign in.** The Pro upgrade requires internet access for checkout, payment verification and retrieving the installer. Apex runs offline after installation; no ongoing internet connection is required.
 
-Use the current Demo (v1.0.1), not older payment links. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly. See the [upgrade status](docs/QUICK_START.md#upgrading-to-pro).
+Use the current Demo (v1.0.1), not older payment links. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly.
 
 ## Local and remote setup support\n\nJohannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.\n\n## Get started
 
