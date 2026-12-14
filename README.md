@@ -2,7 +2,7 @@
 
 [![Apex Neural Studio v1.0.1 by FREEdom ADV. Free 50,000-token Demo for Windows 10/11.](site/assets/apex-neural-studio-v1.0.1-banner.jpg)](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
-**Your AI. Your hardware. Your privacy.**
+**Losing your internet connection shouldn’t mean losing access to useful help.**
 
 An offline companion and workspace for Windows 10/11 (x64), independently developed by FREEdom ADV.
 
