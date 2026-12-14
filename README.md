@@ -4,11 +4,11 @@
 
 **Your AI. Your hardware. Your privacy.**
 
-A local-first AI companion and workspace for Windows 10/11 (x64), independently developed by FREEdom ADV.
+An offline companion and workspace for Windows 10/11 (x64), independently developed by FREEdom ADV.
 
 [FREEdom ADV company website](https://sites.google.com/view/freedom-adv-apex-neural-studio/)
 
-Run supported GGUF models on your own computer, retain local conversation memory and interact with your AI without requiring a cloud inference service for core local conversations.
+Download one Windows installer. The free Demo includes what it needs to start your first offline conversation after setup. No Apex account, separate model downloads or technical configuration. Conversations and memory stay on your PC.
 
 ## Try the free Demo
 
@@ -30,7 +30,7 @@ Use the current Demo (v1.0.1), not older payment links. If you already paid, do 
 
 ## Why Apex Neural Studio?
 
-- Native x64 local GGUF inference.
+- Offline conversations on your Windows PC.
 - Persistent local conversation memory.
 - Local-only companion personalisation: no online user account required. FREEdom ADV states that personalisation information and conversations are not transmitted to external services.
 - Multilingual interaction, subject to the selected model's capabilities.
