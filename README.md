@@ -16,7 +16,7 @@ Download one Windows installer. The free Demo includes what it needs to start yo
 
 [Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify the v1.0.1 installer](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
-**Apex Pro is temporarily paused.** New Pro purchases and downloads are unavailable while we complete testing. The free Demo is still available and runs offline after installation.
+**A quick update on Apex Pro:** We found a bug and are working on a fix. Pro will be available to purchase again once we’ve verified the fix. Thanks for your patience. The free Demo is still available and runs offline after installation. [Check the landing page for Pro updates](https://freedomadv.pages.dev/#pro-status).
 
 If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly.
 
