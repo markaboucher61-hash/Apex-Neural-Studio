@@ -16,13 +16,9 @@ Download one Windows installer. The free Demo includes what it needs to start yo
 
 [Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify the v1.0.1 installer](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
-No subscription is required for Pro. Try the free evaluation on your own hardware before purchasing.
+**Apex Pro is temporarily paused.** New Pro purchases and downloads are unavailable while we complete testing. The free Demo is still available and runs offline after installation.
 
-**Apex Pro is a US$9.99 one-time upgrade.** Install the current Windows Demo (v1.0.1) on the PC you want to upgrade. In the Demo, open **Pay Pro** and select **Open PayPal Checkout & Auto-Installer**. After approving payment in PayPal, verify the payment on the return page and download **Apex Pro Setup**. Run setup on the same Windows PC and enter the private checkout code shown on the return page. [See the current release and upgrade instructions](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
-
-**Apex does not require you to create an account or sign in.** The Pro upgrade requires internet access for checkout, payment verification and retrieving the installer. Apex runs offline after installation; no ongoing internet connection is required.
-
-Use the current Demo (v1.0.1), not older payment links. If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly.
+If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly.
 
 ## Local and remote setup support\n\nJohannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.\n\n## Get started
 
@@ -41,11 +37,11 @@ Use the current Demo (v1.0.1), not older payment links. If you already paid, do 
 
 | | Demo | Pro |
 |---|---|---|
-| Price | Free | US$9.99 one-time purchase |
+| Price | Free | Temporarily unavailable |
 | Token allowance | 50,000-token evaluation | Unlimited application token allowance |
-| Getting started | Download from GitHub Releases | Review the upgrade offer in the application |
+| Getting started | Download from GitHub Releases | New purchases and downloads paused |
 
-Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements. Review the actual upgrade screen and purchase terms before paying.
+Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
 
 ## In development: Apex Mobile
 
