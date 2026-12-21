@@ -6,7 +6,7 @@
 
 I built Apex Neural Studio for everyday use. It’s an offline assistant for Windows 10/11 (x64) that works without internet. You don’t need an account, and there’s no complicated setup.
 
-[FREEdom ADV company website](https://sites.google.com/view/freedom-adv-apex-neural-studio/)
+[FREEdom ADV official website](https://sites.google.com/view/freedom-adv/freedom-adv)
 
 Download one Windows installer. The free Demo includes what it needs to start your first offline conversation after setup. No Apex account, separate model downloads or technical configuration. Conversations and memory stay on your PC.
 
@@ -16,11 +16,15 @@ Download one Windows installer. The free Demo includes what it needs to start yo
 
 [Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify the v1.0.1 installer](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
-**A quick update on Apex Pro:** We found a bug and are working on a fix. Pro will be available to purchase again once we’ve verified the fix. Thanks for your patience. The free Demo is still available and runs offline after installation. [Check the landing page for Pro updates](https://freedomadv.pages.dev/#pro-status).
+**Apex Pro status:** New purchases and downloads are paused while we verify the Windows upgrade from Demo through checkout, delivery and installation. The free Demo is still available and runs offline after installation. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
 
 If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly.
 
-## Local and remote setup support\n\nJohannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.\n\n## Get started
+## Local and remote setup support
+
+Johannesburg-area setup support is available for local customers. Remote setup and guidance are available worldwide.
+
+## Get started
 
 [**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
 
