@@ -18,7 +18,9 @@ Download one Windows installer. The free Demo includes what it needs to start yo
 
 ## APEX PRO IS BACK!
 
-**The wait is over.** Apex Pro is available again. Thank you for your patience. We’ve included a little extra as a thank-you for the wait.
+**The wait is over.** Apex Pro is available again. We’re sorry for the delay and thank you for your patience. We took the time to stabilise Apex Pro and verify checkout, delivery and installation. We’ve included a little extra as a thank-you for the wait.
+
+Need another language? **Additional languages can be considered on request.**
 
 **US$9.99 once. No subscription.** Open the free Windows Demo, click **Pay Pro**, and follow the checkout to download and install Apex Pro. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
 
