@@ -16,7 +16,11 @@ Download one Windows installer. The free Demo includes what it needs to start yo
 
 [Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify the v1.0.1 installer](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
-**Apex Pro status:** New purchases and downloads are paused while we verify the Windows upgrade from Demo through checkout, delivery and installation. The free Demo is still available and runs offline after installation. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
+## APEX PRO IS BACK!
+
+**The wait is over.** Apex Pro is available again. Thank you for your patience. We’ve included a little extra as a thank-you for the wait.
+
+**US$9.99 once. No subscription.** Open the free Windows Demo, click **Pay Pro**, and follow the checkout to download and install Apex Pro. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
 
 If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly.
 
@@ -41,9 +45,9 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 
 | | Demo | Pro |
 |---|---|---|
-| Price | Free | Temporarily unavailable |
+| Price | Free | US$9.99 once |
 | Token allowance | 50,000-token evaluation | Unlimited application token allowance |
-| Getting started | Download from GitHub Releases | New purchases and downloads paused |
+| Getting started | Download from GitHub Releases | Click Pay Pro in the Demo |
 
 Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
 
