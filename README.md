@@ -2,13 +2,15 @@
 
 [![Apex Neural Studio v1.0.1 by FREEdom ADV. Free 50,000-token Demo for Windows 10/11.](site/assets/apex-neural-studio-v1.0.1-banner.jpg)](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
-**Your computer. Your intelligence. Yours to keep.**
+**Your AI. Your PC. Your freedom.**
+
+**Apex Pro — US$9.99 once. No daily usage quotas. No usage cooldowns.**
 
 I built Apex Neural Studio because I believe useful offline intelligence should be within everyone's reach. Whether you're learning something new, practising a skill or simply need a little help getting through the day, I wanted you to have that help right there on your own Windows 10/11 PC (x64), without an account or another monthly bill.
 
 [FREEdom ADV official website](https://sites.google.com/view/freedom-adv/freedom-adv)
 
-One installer and you're ready to get going. There's no need to hunt for separate files or set up complicated software. Try the free Demo first, and make yourself at home. Your conversations and memory stay on your PC.
+One installation and you're ready to get going. No separate downloads to hunt for, no complicated manual setup and no Apex account required. Try the free Demo first, and make yourself at home. Your conversations and memory stay on your PC.
 
 ## Try the free Demo
 
@@ -22,7 +24,7 @@ One installer and you're ready to get going. There's no need to hunt for separat
 
 Need another language? **Additional languages can be considered on request.**
 
-**US$9.99 once. No monthly payments. No account sign-up for Apex.** Once you've bought Pro, it's yours to keep using under the software licence. Open the free Windows Demo, select **Pay Pro**, and follow checkout to download and install it. You need an internet connection for the purchase and download; after installation, everyday use requires no internet data. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
+**US$9.99 once. No monthly payments, daily usage quotas or usage cooldowns. No account sign-up for Apex.** Once you've bought Pro, it's yours to keep using under the software licence. Open the free Windows Demo, select **Pay Pro**, and follow checkout to download and install it. You need an internet connection for the purchase and download; after installation, everyday use requires no internet data. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
 
 If Apex makes a difference in your day, please spread the word! Every bit of support means a great deal to me.
 
@@ -50,7 +52,7 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 | | Demo | Pro |
 |---|---|---|
 | Price | Free | US$9.99 once |
-| Token allowance | 50,000-token evaluation | No fixed Demo token cap |
+| Token allowance | 50,000-token evaluation | No fixed Demo token cap or daily usage quota |
 | Getting started | Download from GitHub Releases | Click Pay Pro in the Demo |
 
 Pro brings integrated offline neural voices, voice and language choices and more everyday help. The capabilities depend on your hardware and the task. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
