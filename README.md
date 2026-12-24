@@ -2,13 +2,13 @@
 
 [![Apex Neural Studio v1.0.1 by FREEdom ADV. Free 50,000-token Demo for Windows 10/11.](site/assets/apex-neural-studio-v1.0.1-banner.jpg)](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
-**Losing your internet connection shouldn’t mean losing access to useful help.**
+**Your computer. Your intelligence. Yours to keep.**
 
-I built Apex Neural Studio for everyday use. It’s an offline assistant for Windows 10/11 (x64) that works without internet. You don’t need an account, and there’s no complicated setup.
+I built Apex Neural Studio because I believe useful offline intelligence should be within everyone's reach. Whether you're learning something new, practising a skill or simply need a little help getting through the day, I wanted you to have that help right there on your own Windows 10/11 PC (x64), without an account or another monthly bill.
 
 [FREEdom ADV official website](https://sites.google.com/view/freedom-adv/freedom-adv)
 
-Download one Windows installer. The free Demo includes what it needs to start your first offline conversation after setup. No Apex account, separate model downloads or technical configuration. Conversations and memory stay on your PC.
+One installer and you're ready to get going. There's no need to hunt for separate files or set up complicated software. Try the free Demo first, and make yourself at home. Your conversations and memory stay on your PC.
 
 ## Try the free Demo
 
@@ -18,13 +18,15 @@ Download one Windows installer. The free Demo includes what it needs to start yo
 
 ## APEX PRO IS BACK!
 
-**The wait is over.** Apex Pro is available again. We’re sorry for the delay and thank you for your patience. We took the time to stabilise Apex Pro and verify checkout, delivery and installation. We’ve included a little extra as a thank-you for the wait.
+**Apex Pro is back, with a few surprises!** Thank you for bearing with me while I got Pro ready. I've worked hard to make sure checkout, delivery and installation are working, and included a little extra to say thank you for your patience.
 
 Need another language? **Additional languages can be considered on request.**
 
-**US$9.99 once. No subscription.** Open the free Windows Demo, click **Pay Pro**, and follow the checkout to download and install Apex Pro. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
+**US$9.99 once. No monthly payments. No Apex account.** Once you've bought Pro, it's yours to keep using under the software licence. Open the free Windows Demo, select **Pay Pro**, and follow checkout to download and install it. You need an internet connection for the purchase and download; afterwards, Apex runs offline. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
 
-If you already paid, do not pay again. Contact FREEdom ADV privately through PayPal messaging on your original transaction, if available. Do not post your receipt or device ID publicly.
+If Apex makes a difference in your day, please spread the word! Every bit of support means a great deal to me.
+
+Already paid but haven't received your download? Please don't pay again. Get in touch privately through PayPal messaging on your original transaction, where available, and I'll be happy to help. Please keep your receipt and device ID private.
 
 ## Local and remote setup support
 
@@ -39,19 +41,19 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 - Offline conversations on your Windows PC.
 - Persistent local conversation memory.
 - Local-only companion personalisation: no online user account required. FREEdom ADV states that personalisation information and conversations are not transmitted to external services.
-- Multilingual interaction, subject to the selected model's capabilities.
+- Help with conversations in different languages.
 - A desktop companion designed around personalisation and local operation.
-- Independent development by FREEdom ADV.
+- Independently built by FREEdom ADV, for people who want to get things done on their own PC.
 
 ## Choose your edition
 
 | | Demo | Pro |
 |---|---|---|
 | Price | Free | US$9.99 once |
-| Token allowance | 50,000-token evaluation | Unlimited application token allowance |
+| Token allowance | 50,000-token evaluation | No fixed Demo token cap |
 | Getting started | Download from GitHub Releases | Click Pay Pro in the Demo |
 
-Pro includes offline document analysis, self-healing, atomic snapshots, local neural voice, and voice and language selection. Model context and hardware limits still apply. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
+Pro brings spoken replies, voice and language choices and more everyday help. The capabilities depend on your hardware and the task. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
 
 ## In development: Apex Mobile
 
@@ -63,7 +65,7 @@ A separate Tier 3 release is prepared for a future announcement once 15,000 Pro 
 
 ## See offline operation
 
-The release assets include a screen recording demonstrating interaction with Apex Neural Studio while the computer's networking hardware is disabled. This demonstrates offline operation for the functions exercised in that recording, rather than a guarantee that every possible operation is offline.
+I'd love for you to see Apex in action. In the original demonstration, I disabled the computer's networking hardware and showed Apex responding offline. You can watch the functions demonstrated for yourself.
 
 [Watch the original offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.0) or [download the current Windows Demo](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
 
@@ -80,9 +82,9 @@ Use the version information supplied with your download. Check Windows publisher
 
 ## About FREEdom ADV
 
-I’m Mark Anthony Boucher, founder and solo developer of FREEdom ADV. I’m a multidisciplinary technology specialist with a Diploma in Electronic Engineering, an ECDL earned in 2007 through a university in England, long-term Microsoft and Windows experience, Google Product Specialist experience, and specialist MIT distance-learning training in Cross-Platform Mobile Application Development. That MIT programme was discontinued because of a lack of student interest before the professional diploma could be completed.
+I'm Mark Anthony Boucher, the founder and independent developer behind FREEdom ADV. My interest in technology goes back to the days of MS-DOS 6.2. I went on to earn my Diploma in Electronic Engineering and, in 2007, my European Computer Driving Licence (ECDL) through the British Computer Institute in the UK. I'm a Google Product Specialist and have tested pre-release versions of Windows from the Vista era through Windows 11 Canary. I've worked with industrial control systems, PLC programming and full-stack application development.
 
-I have developed Apex Neural Studio independently over three years, combining software engineering, local intelligence systems, desktop automation, multimodal interfaces, generative technology, testing, documentation, and product design. FREEdom ADV is self-funded and independent. Product capabilities, privacy behavior, hardware requirements, and availability should be evaluated from the published documentation and release materials.
+Apex Neural Studio is the result of three years of independent research, development and testing. What matters to me is making that technology useful in everyday life, especially for people who cannot afford another subscription. FREEdom ADV is self-funded and independent, and I appreciate everyone who takes the time to try what I've built. Your suggestions and feedback are genuinely welcome.
 
 The application is proprietary software. Public availability of this repository and its Demo does not constitute an open-source licence. Review the applicable software terms before use.
 
