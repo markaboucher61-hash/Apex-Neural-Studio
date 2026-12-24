@@ -2,7 +2,7 @@
 
 ## v1.0.1 · Current public Demo
 
-Current Windows 10/11 x64 Demo. See the [v1.0.1 release](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1) for the installer and checksum. The free Demo is available; the in-app Pro checkout is being reverified.
+Current Windows 10/11 x64 Demo. See the [v1.0.1 release](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1) for the installer and checksum. The free Demo and in-app Pro upgrade are available. Pro checkout, delivery and installation have been verified. Apex Pro costs US$9.99 once, with no monthly subscription, daily cumulative usage quotas or usage cooldowns. Integrated offline neural voices are included. No Apex account is required; purchase and download require internet access, but everyday use after installation works offline.
 
 ## v1.0.0 · Original release (archive)
 
