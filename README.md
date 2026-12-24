@@ -22,7 +22,7 @@ One installer and you're ready to get going. There's no need to hunt for separat
 
 Need another language? **Additional languages can be considered on request.**
 
-**US$9.99 once. No monthly payments. No Apex account.** Once you've bought Pro, it's yours to keep using under the software licence. Open the free Windows Demo, select **Pay Pro**, and follow checkout to download and install it. You need an internet connection for the purchase and download; afterwards, Apex runs offline. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
+**US$9.99 once. No monthly payments. No account sign-up for Apex.** Once you've bought Pro, it's yours to keep using under the software licence. Open the free Windows Demo, select **Pay Pro**, and follow checkout to download and install it. You need an internet connection for the purchase and download; after installation, everyday use requires no internet data. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
 
 If Apex makes a difference in your day, please spread the word! Every bit of support means a great deal to me.
 
@@ -40,7 +40,7 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 
 - Offline conversations on your Windows PC.
 - Persistent local conversation memory.
-- Local-only companion personalisation: no online user account required. FREEdom ADV states that personalisation information and conversations are not transmitted to external services.
+- Local-only companion personalisation: no online user account required. Apex is designed without application telemetry; personalisation information and conversations stay on your PC.
 - Help with conversations in different languages.
 - A desktop companion designed around personalisation and local operation.
 - Independently built by FREEdom ADV, for people who want to get things done on their own PC.
@@ -53,7 +53,7 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 | Token allowance | 50,000-token evaluation | No fixed Demo token cap |
 | Getting started | Download from GitHub Releases | Click Pay Pro in the Demo |
 
-Pro brings spoken replies, voice and language choices and more everyday help. The capabilities depend on your hardware and the task. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
+Pro brings integrated offline neural voices, voice and language choices and more everyday help. The capabilities depend on your hardware and the task. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
 
 ## In development: Apex Mobile
 
