@@ -57,14 +57,6 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 
 Pro brings integrated offline neural voices, voice and language choices and more everyday help. The capabilities depend on your hardware and the task. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
 
-## In development: Apex Mobile
-
-FREEdom ADV is prototyping a separate Android app for on-device scam checks and private file sharing. The first prototype uses a simulated traffic-fine message and synthetic documents to test the flow. Apex Mobile is not publicly available yet; the next milestone is Android device testing.
-
-## Tier 3 future announcement
-
-A separate Tier 3 release is prepared for a future announcement once 15,000 Pro licenses have been achieved. It is separate from the current Demo and US$9.99 Pro release. Availability, terms and eligibility will be announced separately.
-
 ## See offline operation
 
 I'd love for you to see Apex in action. In the original demonstration, I disabled the computer's networking hardware and showed Apex responding offline. You can watch the functions demonstrated for yourself.
