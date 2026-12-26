@@ -8,9 +8,16 @@
 
 I built Apex Neural Studio because I believe useful offline intelligence should be within everyone's reach. Whether you're learning something new, practising a skill or simply need a little help getting through the day, I wanted you to have that help right there on your own Windows 10/11 PC (x64), without an account or another monthly bill.
 
-[FREEdom ADV official website](https://sites.google.com/view/freedom-adv/freedom-adv)
+Looking for **offline AI**, an AI assistant that works without internet, or private AI for your Windows PC? Apex Neural Studio is made by FREEdom ADV (Freedom Advanced). Learn more and find the free Demo on the [official FREEdom ADV website](https://sites.google.com/view/freedom-adv/freedom-adv).
 
 One installation and you're ready to get going. No separate downloads to hunt for, no complicated manual setup and no Apex account required. Try the free Demo first, and make yourself at home. Your conversations and memory stay on your PC.
+
+## Everyday questions about offline AI
+
+- **Can I use AI without internet?** Yes. Apex runs on your own PC after installation; the internet is needed for initial download and purchase, not normal offline use.
+- **Is there a free AI app for my computer?** Try the free Apex Neural Studio Demo for Windows 10 and 11.
+- **Can I have private AI without a subscription?** Apex Pro costs US$9.99 once. It is designed without application telemetry and does not require an Apex account.
+- **Where is Freedom ADV's website?** Visit [FREEdom ADV](https://sites.google.com/view/freedom-adv/freedom-adv), the company behind Apex Neural Studio.
 
 ## Try the free Demo
 
