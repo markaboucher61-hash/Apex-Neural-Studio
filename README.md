@@ -90,3 +90,7 @@ Apex Neural Studio is the result of three years of independent research, develop
 The application is proprietary software. Public availability of this repository and its Demo does not constitute an open-source licence. Review the applicable software terms before use.
 
 **Intelligence without intrusion.**
+
+## More from FREEdom ADV
+
+Explore our [upcoming product catalogue](https://github.com/markaboucher61-hash/FREEdom-ADV-Products). Those separate utilities are being prepared for release; the Apex Demo and Pro remain available through the existing links above.
