@@ -4,9 +4,9 @@ Apex Neural Studio is designed for local GGUF inference and persistent local con
 
 | Operation | Connectivity |
 |---|---|
-| Core local inference with an available compatible model | Designed for offline use |
+| Core local inference using the included, preconfigured runtime | Designed for offline use |
 | Local conversation memory | Designed for local operation |
-| Downloading the installer or optional additional files from the internet | Internet required for the download |
+| Downloading the installer or an explicitly requested update from the internet | Internet required for the download |
 | Pro checkout, verification, and download and installation | Internet required during the upgrade |
 | Using Apex Pro after installation | Runs offline; no ongoing connection required |
 | Activation, updates and other optional operations | Exact behaviour not yet documented here |

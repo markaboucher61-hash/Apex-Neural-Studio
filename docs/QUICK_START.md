@@ -2,7 +2,7 @@
 
 ## Before downloading
 
-Apex Neural Studio targets Windows 10/11 x64. Local model performance depends on CPU, GPU, available RAM and model size. See [system requirements](SYSTEM_REQUIREMENTS.md) for developer-specified Pro hardware recommendations.
+Apex Neural Studio targets Windows 10/11 x64. The included, preconfigured offline intelligence is ready after installation; no separate model download or model selection is required. Performance depends on CPU, GPU, available RAM and the task. See [system requirements](SYSTEM_REQUIREMENTS.md) for developer-specified Pro hardware recommendations.
 
 1. Open the [latest release](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
 2. Review its version, notes and available downloads. Choose the current v1.0.1 Demo setup executable, not an original v1.0.0 archive.

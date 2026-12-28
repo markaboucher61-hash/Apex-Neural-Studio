@@ -15,6 +15,7 @@ One installation and you're ready to get going. No separate downloads to hunt fo
 ## Everyday questions about offline AI
 
 - **Can I use AI without internet?** Yes. Apex runs on your own PC after installation; the internet is needed for initial download and purchase, not normal offline use.
+- **Do I need to download or configure a separate model?** No. Apex is supplied as a preconfigured, ready-to-use offline Windows application. It is not advertised as a model-download or model-management frontend.
 - **Is there a free AI app for my computer?** Try the free Apex Neural Studio Demo for Windows 10 and 11.
 - **Can I have private AI without a subscription?** Apex Pro costs US$9.99 once. It is designed without application telemetry and does not require an Apex account.
 - **Where is Freedom ADV's website?** Visit [FREEdom ADV](https://sites.google.com/view/freedom-adv/freedom-adv), the company behind Apex Neural Studio.
