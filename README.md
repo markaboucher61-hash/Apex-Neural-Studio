@@ -1,4 +1,6 @@
-# Apex Neural Studio v1.0.1
+# FREEdom ADV | Apex Neural Studio v1.0.1
+
+Apex Neural Studio is a proprietary, ready-to-use offline AI application for Windows developed and published by **FREEdom ADV (Freedom Advanced)**. [Official FREEdom ADV website](https://sites.google.com/view/freedom-adv/freedom-adv) · [Current public Windows Demo release](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
 
 [![Apex Neural Studio v1.0.1 by FREEdom ADV. Free 50,000-token Demo for Windows 10/11.](site/assets/apex-neural-studio-v1.0.1-banner.jpg)](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
 
@@ -94,4 +96,4 @@ The application is proprietary software. Public availability of this repository 
 
 ## More from FREEdom ADV
 
-Explore our [upcoming product catalogue](https://github.com/markaboucher61-hash/FREEdom-ADV-Products). Those separate utilities are being prepared for release; the Apex Demo and Pro remain available through the existing links above.
+Explore our [live product catalogue](https://freedomadv.pages.dev/products), featuring 19 additional Windows utilities from FREEdom ADV. The Apex Demo and Pro remain available through the existing links above.
