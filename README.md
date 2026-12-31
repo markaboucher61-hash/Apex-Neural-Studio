@@ -34,7 +34,7 @@ One installation and you're ready to get going. No separate downloads to hunt fo
 
 Need another language? **Additional languages can be considered on request.**
 
-**US$9.99 once. No monthly payments, daily usage quotas or usage cooldowns. No account sign-up for Apex.** Once you've bought Pro, it's yours to keep using under the software licence. Open the free Windows Demo, select **Pay Pro**, and follow checkout to download and install it. You need an internet connection for the purchase and download; after installation, everyday use requires no internet data. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
+**US$9.99 once. No monthly payments, daily usage quotas or usage cooldowns. No account sign-up for Apex.** Once you've bought Pro, it's yours to keep using under the software licence. [Download Get Apex Pro Setup](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.1/Get_Apex_Pro_Setup.exe) and open it to begin the secure US$9.99 PayPal checkout and installation. Existing v1.0.1 Demo users should use this direct link rather than the retired checkout button. You need an internet connection for the purchase and download; after installation, everyday use requires no internet data. [Pro availability and support](https://freedomadv.pages.dev/#pro-status).
 
 If Apex makes a difference in your day, please spread the word! Every bit of support means a great deal to me.
 
@@ -63,7 +63,7 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 |---|---|---|
 | Price | Free | US$9.99 once |
 | Token allowance | 50,000-token evaluation | No fixed Demo token cap or daily usage quota |
-| Getting started | Download from GitHub Releases | Click Pay Pro in the Demo |
+| Getting started | Download from GitHub Releases | [Get Apex Pro Setup](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.1/Get_Apex_Pro_Setup.exe) |
 
 Pro brings integrated offline neural voices, voice and language choices and more everyday help. The capabilities depend on your hardware and the task. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
 
