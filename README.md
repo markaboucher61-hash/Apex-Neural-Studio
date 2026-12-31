@@ -1,8 +1,8 @@
-# FREEdom ADV | Apex Neural Studio v1.0.1
+# FREEdom ADV | Apex Neural Studio v1.0.2
 
 Apex Neural Studio is a proprietary, ready-to-use offline AI application for Windows developed and published by **FREEdom ADV (Freedom Advanced)**. [Official FREEdom ADV website](https://sites.google.com/view/freedom-adv/freedom-adv) · [Current public Windows Demo release](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
 
-[![Apex Neural Studio v1.0.1 by FREEdom ADV. Free 50,000-token Demo for Windows 10/11.](site/assets/apex-neural-studio-v1.0.1-banner.jpg)](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
+[![Apex Neural Studio by FREEdom ADV. Free 50,000-token Demo for Windows 10/11.](site/assets/apex-neural-studio-v1.0.1-banner.jpg)](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.2)
 
 **Your AI. Your PC. Your freedom.**
 
@@ -24,9 +24,9 @@ One installation and you're ready to get going. No separate downloads to hunt fo
 
 ## Try the free Demo
 
-[**Download the Windows Demo installer (415 MB)**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.1/ApexNeuralStudio_v1.0.1_Demo_Setup.exe)
+[**Download the Windows Demo installer (1.84 GB)**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.2/ApexNeuralStudio_v1.0.2_Demo_Setup.exe)
 
-[Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify the v1.0.1 installer](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1)
+[Watch the offline demonstration](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.0/ScreenRecording_11_28_2026.webm) · [Verify the v1.0.2 installer](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.2)
 
 ## APEX PRO IS BACK!
 
@@ -46,7 +46,7 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 
 ## Get started
 
-[**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
+[**Download the free Demo**](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.2) · [Quick start](docs/QUICK_START.md) · [Privacy and connectivity](docs/NETWORK_AND_PRIVACY.md)
 
 ## Why Apex Neural Studio?
 
@@ -62,10 +62,11 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 | | Demo | Pro |
 |---|---|---|
 | Price | Free | US$9.99 once |
-| Token allowance | 50,000-token evaluation | No fixed Demo token cap or daily usage quota |
+| Experience | Same offline Pro workspace, model and voices | Same offline workspace, model and voices |
+| Token allowance | 50,000 output tokens; new replies stop at the limit | No fixed Demo token cap or daily usage quota |
 | Getting started | Download from GitHub Releases | [Get Apex Pro Setup](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.1/Get_Apex_Pro_Setup.exe) |
 
-Pro brings integrated offline neural voices, voice and language choices and more everyday help. The capabilities depend on your hardware and the task. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
+Try the integrated offline neural voices, eight configured app languages, document analysis, memory and diagnostics in the new Demo before buying. Pro removes the 50,000-token allowance. The capabilities depend on your hardware and the task. Standard Pro operation supports entry-level PCs with a 10th-generation Intel Core i3 and 4–8 GB RAM. The Demo installer is 1.84 GB to download; the Pro upgrade is approximately 2 GB to download and 3 GB installed. See [system requirements](docs/SYSTEM_REQUIREMENTS.md) for voice inference requirements.
 
 ## See offline operation
 
