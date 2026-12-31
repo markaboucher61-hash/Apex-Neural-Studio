@@ -19,13 +19,12 @@ See [troubleshooting](TROUBLESHOOTING.md) for help.
 
 ## Upgrading to Pro
 
-Use the current Demo’s **Pay Pro** button. Do not use older payment links or pay a second time. Apex does not require account creation or sign-in.
+If you have Demo v1.0.1, use the [current Get Apex Pro Setup](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.1/Get_Apex_Pro_Setup.exe). The old Demo's payment button uses a retired checkout route.
 
-1. Install [Demo v1.0.1](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.1) on the Windows PC you want to upgrade.
-2. Open **Pay Pro** in the current Demo, select **Open PayPal Checkout & Auto-Installer** and open PayPal checkout from there.
-3. Approve the one-time US$9.99 purchase in PayPal. On the Cloudflare return page, select **Verify payment** and then **Download Apex Pro Setup**.
-4. Run `Get_Apex_Pro_Setup.exe` on the same PC. Enter the private checkout code shown on the return page and select **Verify & Install Pro** in the **setup**, not the Demo. You do not need a GitHub account or to unzip anything.
-5. If setup can’t finish, retry with the same checkout code or contact support privately. Do not pay again.
+1. Download and run Get Apex Pro Setup on the Windows PC where you want to use Pro.
+2. Review the setup prompts, then select **Buy Pro - US$9.99** to open PayPal.
+3. Approve the one-time payment in PayPal. Return to the setup window, where your checkout code is already saved, and select **Verify & Install Pro**.
+4. If you see the browser's payment verification page, follow its instructions. Keep your checkout code private. If setup can't finish, retry verification with the same code or contact support. Don't pay again.
 
 Internet access is required for downloading the Demo and for Pro checkout, verification, and package download and installation. Once installed, everyday Apex use runs offline with no ongoing internet connection or data required.
 
