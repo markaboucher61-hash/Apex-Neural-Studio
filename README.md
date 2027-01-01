@@ -1,6 +1,6 @@
 # FREEdom ADV | Apex Neural Studio v1.0.2
 
-Apex Neural Studio is a proprietary, ready-to-use offline AI application for Windows developed and published by **FREEdom ADV (Freedom Advanced)**. [Official FREEdom ADV website](https://sites.google.com/view/freedom-adv/freedom-adv) · [Current public Windows Demo release](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
+Apex Neural Studio is a proprietary, ready-to-use offline AI application for Windows developed and published by **FREEdom ADV (Freedom Advanced)**. [Official FREEdom ADV website](https://freedomadv.pages.dev/) · [Current public Windows Demo release](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/latest).
 
 [![Apex Neural Studio by FREEdom ADV. Free 50,000-token Demo for Windows 10/11.](site/assets/apex-neural-studio-v1.0.1-banner.jpg)](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/tag/v1.0.2)
 
@@ -10,17 +10,19 @@ Apex Neural Studio is a proprietary, ready-to-use offline AI application for Win
 
 I built Apex Neural Studio because I believe useful offline intelligence should be within everyone's reach. Whether you're learning something new, practising a skill or simply need a little help getting through the day, I wanted you to have that help right there on your own Windows 10/11 PC (x64), without an account or another monthly bill.
 
-Looking for **offline AI**, an AI assistant that works without internet, or private AI for your Windows PC? FREEdom ADV (Freedom Advanced) is an independent software development company. Apex Neural Studio is one of our software products: an offline AI application for Windows. Learn more and find the free Demo on the [official FREEdom ADV website](https://sites.google.com/view/freedom-adv/freedom-adv).
+Looking for **offline AI**, an AI assistant that works without internet, or private AI for your Windows PC? FREEdom ADV (Freedom Advanced) is an independent software development company. Apex Neural Studio is one of our software products: an offline AI application for Windows. Learn more and find the free Demo on the [official FREEdom ADV website](https://freedomadv.pages.dev/).
 
 One installation and you're ready to get going. No separate downloads to hunt for, no complicated manual setup and no Apex account required. Try the free Demo first, and make yourself at home. Your conversations and memory stay on your PC.
+
+[Apex Neural Studio features](https://freedomadv.pages.dev/features) · [Apex Neural Studio FAQ](https://freedomadv.pages.dev/faq)
 
 ## Everyday questions about offline AI
 
 - **Can I use AI without internet?** Yes. Apex runs on your own PC after installation; the internet is needed for initial download and purchase, not normal offline use.
-- **Do I need to download or configure a separate model?** No. Apex is supplied as a preconfigured, ready-to-use offline Windows application. It is not advertised as a model-download or model-management frontend.
+- **Do I need any additional downloads or configuration?** No. Apex is supplied as a preconfigured, ready-to-use offline Windows application. No additional downloads or manual configuration are required.
 - **Is there a free AI app for my computer?** Try the free Apex Neural Studio Demo for Windows 10 and 11.
 - **Can I have private AI without a subscription?** Apex Pro costs US$9.99 once. It is designed without application telemetry and does not require an Apex account.
-- **Where is Freedom ADV's website?** Visit [FREEdom ADV](https://sites.google.com/view/freedom-adv/freedom-adv), the company behind Apex Neural Studio.
+- **Where is Freedom ADV's website?** Visit [FREEdom ADV](https://freedomadv.pages.dev/), the company behind Apex Neural Studio.
 
 ## Try the free Demo
 
@@ -62,7 +64,7 @@ Johannesburg-area setup support is available for local customers. Remote setup a
 | | Demo | Pro |
 |---|---|---|
 | Price | Free | US$9.99 once |
-| Experience | Same offline Pro workspace, model and voices | Same offline workspace, model and voices |
+| Experience | Same offline Pro workspace and voices | Same offline workspace and voices |
 | Token allowance | 50,000 output tokens; new replies stop at the limit | No fixed Demo token cap or daily usage quota |
 | Getting started | Download from GitHub Releases | [Get Apex Pro Setup](https://github.com/markaboucher61-hash/Apex-Neural-Studio/releases/download/v1.0.1/Get_Apex_Pro_Setup.exe) |
 
